@@ -11,6 +11,3 @@ and SaaS products.
 
 - Essays → [pigeonworks.net](https://pigeonworks.net/en?utm_source=github&utm_medium=profile)
 - Books (8 titles) → [Amazon author page](https://www.amazon.co.jp/-/e/B0GRZTZXJH)
-- Small tools: [voicepeak-mcp](https://github.com/shunichi-ikebuchi/voicepeak-mcp) ·
-  [omarchy-arm](https://github.com/shunichi-ikebuchi/omarchy-arm) ·
-  [gh-repos](https://github.com/shunichi-ikebuchi/gh-repos)
